@@ -1,0 +1,4 @@
+requests
+pandas
+questionary
+lxml
